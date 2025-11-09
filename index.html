@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CBW - Collection Black Women by La SØ</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="nav-container">
+                <a href="#accueil" class="logo-link">
+                    <img src="LogoJeanine.png" alt="Logo Jeanine" class="logo-img">
+                </a>
+                <ul class="nav-menu">
+                    <li><a href="#accueil" class="nav-link active">Accueil</a></li>
+                    <li><a href="#collections" class="nav-link">Collections</a></li>
+                </ul>
+                <button class="menu-toggle" aria-label="Menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Section Hero -->
+        <section id="accueil" class="hero">
+            <div class="hero-content">
+                <h2>CBW (Collection Black Women)</h2>
+                <p>by La SØ (La styliste Ølivia)</p>
+                <a href="#collections" class="btn-primary">Explorer</a>
+            </div>
+        </section>
+
+        <!-- Section Collections -->
+        <section id="collections" class="collections-section">
+            <div class="container">
+                <h2 class="section-title">Collections</h2>
+                
+                <!-- Filtres -->
+                <div class="filters">
+                    <button class="filter-btn active" data-filter="all">Toutes</button>
+                    <button class="filter-btn" data-filter="femme">Femme</button>
+                </div>
+
+                <!-- Grille de collections (Desktop) -->
+                <div class="collections-grid" id="collectionsGrid">
+                    <!-- Les collections seront générées dynamiquement par JavaScript -->
+                </div>
+
+                <!-- Carrousel de collections (Mobile) -->
+                <div class="collections-carousel-container" id="collectionsCarousel">
+                    <button class="carousel-btn carousel-prev" id="carouselPrev" aria-label="Précédent">
+                        <span>&#8249;</span>
+                    </button>
+                    <div class="collections-carousel" id="collectionsCarouselInner">
+                        <!-- Les collections seront générées dynamiquement par JavaScript -->
+                    </div>
+                    <button class="carousel-btn carousel-next" id="carouselNext" aria-label="Suivant">
+                        <span>&#8250;</span>
+                    </button>
+                    <div class="carousel-dots" id="carouselDots">
+                        <!-- Les points seront générés dynamiquement par JavaScript -->
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Modal pour afficher l'image en grand -->
+    <div id="imageModal" class="image-modal">
+        <span class="close-modal">&times;</span>
+        <img class="modal-image-full" id="modalImageFull" src="" alt="Image en grand">
+    </div>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <img src="LogoJeanine.png" alt="Logo Jeanine" class="footer-logo">
+                <p>&copy; 2025 Collection Mode. Tous droits réservés.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
